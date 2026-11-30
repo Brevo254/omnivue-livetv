@@ -1,13 +1,13 @@
 {
-  "versionCode": 11,
-  "versionName": "1.1.0",
+  "versionCode": 12,
+  "versionName": "1.1.1",
   "changelog": [
-    "OMNIVUE 1.1.0 — SPORTS, REIMAGINED!",
+    "OMNIVUE 1.1.1 — STABILITY & SECTION FIXES",
     "--------------------------------------------------",
-    "⚽ A refreshed Sports experience with a redesigned interface.",
-    "🎨 Improved visuals and content presentation.",
-    "🎮 Smoother navigation across the Sports section.",
-    "⚡ General performance improvements and refinements.",
+    "🎬 Restored connection to the Movies catalog.",
+    "🔧 Endpoint adjustments to keep key sections running smoothly.",
+    "⚡ Under-the-hood stability and feed loading improvements.",
+    "🛠️ Ongoing work behind the scenes to restore the Kids section.",
     "--------------------------------------------------",
     "Thank you for being part of Omnivue!"
   ],

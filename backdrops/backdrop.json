@@ -14,6 +14,7 @@
       "backdrop": {
         "display_mode": "FULL_SCREEN",
         "cycle_interval_ms": 5000,
+        "video_url":"https://v1.pinimg.com/videos/iht/hls/1e/13/ca/1e13ca7d5a7c76e0bad7f63aeb68cafb_540w.m3u8",
         "urls": [
           "https://www.dstv.com/media/a0ifrcki/1920x1080_new-dstv-packs_sports.png?width=300",
           "https://i.pinimg.com/1200x/c3/a4/35/c3a435dabb705a535e79acfb766598b2.jpg",
@@ -52,8 +53,8 @@
       "stat_text": "450+ SHOWS • BIG FUN FOR LITTLE MINDS",
       "accent_color": "#FFD000",
       "icon_url": "https://i.pinimg.com/1200x/70/5a/d5/705ad5dc90e512df3a8562def7d4a37d.jpg",
-      "is_active": true,
-      "is_beta": false,
+      "is_active": false,
+      "is_beta": true,
       "backdrop": {
         "display_mode": "FULL_SCREEN",
         "cycle_interval_ms": 5000,
