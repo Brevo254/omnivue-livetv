@@ -1,13 +1,10 @@
 {
-  "versionCode": 12,
-  "versionName": "1.1.1",
+  "versionCode": 13,
+  "versionName": "1.1.2",
   "changelog": [
-    "OMNIVUE 1.1.1 — STABILITY & SECTION FIXES",
+    "OMNIVUE 1.1.2 — LAUNCHER UPDATE",
     "--------------------------------------------------",
-    "🎬 Restored connection to the Movies catalog.",
-    "🔧 Endpoint adjustments to keep key sections running smoothly.",
-    "⚡ Under-the-hood stability and feed loading improvements.",
-    "🛠️ Ongoing work behind the scenes to restore the Kids section.",
+    "🛠️ New launcher icon design for easy identification",
     "--------------------------------------------------",
     "Thank you for being part of Omnivue!"
   ],
