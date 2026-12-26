@@ -101,8 +101,8 @@
       "stat_text": "MOVIES FOR EVERY MOOD • STORIES THAT STAY",
       "accent_color": "#FF9A4D",
       "icon_url": "https://i.pinimg.com/1200x/3d/4c/62/3d4c62908524a6a9fa2ee670acc26a32.jpg",
-      "is_active": true,
-      "is_beta": false,
+      "is_active": false,
+      "is_beta": true,
       "backdrop": {
         "display_mode": "FULL_SCREEN",
         "cycle_interval_ms": 5000,
